@@ -1,0 +1,18 @@
+[project]
+name = "tcp-chat-room"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "pritish-git", email = "legaldeveloper18@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+server = "tcp_chat_room.server:run"
+client = "tcp_chat_room.client:run"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
